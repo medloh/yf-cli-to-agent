@@ -1,0 +1,140 @@
+{
+  "My Custom Stock Report #1": {
+    "name": "My Custom Stock Report #1",
+    "sections": {
+      "price_overview": {
+        "enabled": true,
+        "fields": {
+          "price": true,
+          "market_cap": true,
+          "pe_trailing": true,
+          "pe_forward": true,
+          "eps_trailing": false,
+          "eps_forward": false,
+          "week_52_low": false,
+          "week_52_high": false
+        }
+      },
+      "price_chart": {
+        "enabled": true,
+        "fields": {
+          "1d": true,
+          "5d": false,
+          "3mo": false,
+          "ytd": true,
+          "1y": false,
+          "5y": false,
+          "max": true
+        }
+      },
+      "financial_health": {
+        "enabled": true,
+        "fields": {
+          "total_cash": true,
+          "total_debt": true,
+          "free_cashflow": true,
+          "dividend_rate": true,
+          "dividend_yield": true,
+          "payout_ratio": true
+        }
+      },
+      "annual_financials": {
+        "enabled": false,
+        "fields": {
+          "revenue": true,
+          "net_income": true,
+          "margin": true
+        }
+      },
+      "quarterly_financials": {
+        "enabled": false,
+        "fields": {
+          "revenue": true,
+          "net_income": true,
+          "margin": true
+        }
+      },
+      "analyst_estimates": {
+        "enabled": true,
+        "fields": {
+          "eps_est": true,
+          "rev_est": true,
+          "eps_growth": true,
+          "rev_growth": true
+        }
+      }
+    }
+  },
+  "Earnings and Revenue Report": {
+    "name": "Earnings and Revenue Report",
+    "sections": {
+      "price_overview": {
+        "enabled": true,
+        "layout": "metrics",
+        "fields": {
+          "price": true,
+          "market_cap": false,
+          "pe_trailing": true,
+          "pe_forward": true,
+          "eps_trailing": true,
+          "eps_forward": true,
+          "week_52_low": false,
+          "week_52_high": false
+        }
+      },
+      "price_chart": {
+        "enabled": true,
+        "layout": "chart",
+        "fields": {
+          "1d": true,
+          "5d": true,
+          "3mo": true,
+          "ytd": true,
+          "1y": true,
+          "5y": true,
+          "max": true
+        }
+      },
+      "financial_health": {
+        "enabled": false,
+        "layout": "metrics",
+        "fields": {
+          "total_cash": true,
+          "total_debt": true,
+          "free_cashflow": true,
+          "dividend_rate": true,
+          "dividend_yield": true,
+          "payout_ratio": true
+        }
+      },
+      "annual_financials": {
+        "enabled": true,
+        "layout": "bar",
+        "fields": {
+          "revenue": true,
+          "net_income": true,
+          "margin": true
+        }
+      },
+      "quarterly_financials": {
+        "enabled": true,
+        "layout": "bar",
+        "fields": {
+          "revenue": true,
+          "net_income": true,
+          "margin": true
+        }
+      },
+      "analyst_estimates": {
+        "enabled": true,
+        "layout": "bar",
+        "fields": {
+          "eps_est": true,
+          "rev_est": true,
+          "eps_growth": true,
+          "rev_growth": true
+        }
+      }
+    }
+  }
+}

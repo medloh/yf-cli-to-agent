@@ -1,0 +1,22 @@
+# YouTube production notes — not for public repo
+youtube/
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# uv
+.python-version
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
