@@ -1,6 +1,6 @@
 # Episode 2 — Local Webapp Stock Report
 
-**YouTube:** *(link after publishing)*
+**YouTube:** https://www.youtube.com/watch?v=o0re4J8iiNo
 
 A Python + Streamlit webapp that uses the Yahoo Finance CLI as its
 data source. Design custom report templates, run them against any
